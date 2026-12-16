@@ -138,8 +138,7 @@ mall-autotest/
 │   ├── test_plan.md
 │   ├── test_cases.md
 │   ├── defects.md
-│   ├── test_report.md
-│   └── interview-qa.md
+│   └── test_report.md
 ├── scripts/
 │   ├── start-deps.ps1      # 启动/初始化 MongoDB、RabbitMQ
 │   └── run-tests.ps1
@@ -153,4 +152,3 @@ mall-autotest/
 - [测试用例](docs/test_cases.md)（36 条自动化 + 15 条手工）
 - [缺陷记录](docs/defects.md)
 - [测试报告](docs/test_report.md)
-- [面试问答](docs/interview-qa.md)
